@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOE — Loyalty Over Everything</title>
+<style>
+:root{--black:#070707;--white:#f5f5f5;--red:#d4141b;--gray:#a8a8a8;--card:#111}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--black);color:var(--white);line-height:1.4}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;width:100%;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:20px 6%;background:linear-gradient(#070707ee,transparent);backdrop-filter:blur(5px)}
+.logo{font-size:28px;font-weight:900;letter-spacing:-2px}
+.logo span{color:var(--red)}
+.navlinks{display:flex;gap:28px;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.hero{min-height:100vh;display:flex;align-items:flex-end;padding:120px 6% 70px;position:relative;overflow:hidden;background:#090909}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,#30303055,transparent 35%),linear-gradient(90deg,#000 10%,transparent 70%);z-index:1}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.58;filter:contrast(1.1) saturate(.7)}
+.hero-content{position:relative;z-index:2;max-width:700px}
+.kicker{font-size:12px;letter-spacing:4px;font-weight:800;color:var(--red);margin-bottom:15px}
+h1{font-size:clamp(70px,14vw,180px);line-height:.78;letter-spacing:-9px;font-weight:1000}
+h1 span{color:var(--red)}
+.tagline{font-size:clamp(18px,3vw,30px);font-weight:700;margin:25px 0 30px;letter-spacing:1px}
+.btn{display:inline-block;padding:15px 26px;border:1px solid #fff;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;transition:.2s}
+.btn:hover{background:#fff;color:#000}
+section{padding:95px 6%}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px}
+.section-head h2{font-size:clamp(34px,5vw,65px);letter-spacing:-3px}
+.section-head p{color:var(--gray);font-size:13px;letter-spacing:1px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{background:var(--card);border:1px solid #222;overflow:hidden}
+.product-img{aspect-ratio:1/1.1;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#1b1b1b,#090909);position:relative;overflow:hidden}
+.product-img:after{content:"LOE";font-size:100px;font-weight:1000;letter-spacing:-8px;color:#ffffff09;position:absolute;transform:rotate(-15deg)}
+.mock-shirt{width:55%;height:65%;background:#050505;clip-path:polygon(25% 0,75% 0,100% 25%,82% 37%,78% 100%,22% 100%,18% 37%,0 25%);position:relative;z-index:2;box-shadow:0 20px 50px #000}
+.mock-shirt:after{content:"LOE";position:absolute;top:43%;left:50%;transform:translate(-50%,-50%);font-size:32px;font-weight:1000;letter-spacing:-3px;color:#eee}
+.mock-shirt.red:after{color:var(--red)}
+.product-info{padding:20px}
+.product-info h3{font-size:18px;margin-bottom:8px}
+.product-info p{color:var(--gray);font-size:12px;text-transform:uppercase;letter-spacing:1.5px}
+.coming{display:inline-block;margin-top:15px;color:var(--red);font-weight:900;font-size:11px;letter-spacing:2px}
+.about{background:#0d0d0d;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about h2{font-size:clamp(40px,6vw,80px);line-height:.9;letter-spacing:-4px}
+.about h2 span{color:var(--red)}
+.about p{color:#bbb;max-width:520px;font-size:17px;margin-top:20px}
+.campaign{padding-top:0}
+.campaign img{width:100%;display:block;filter:contrast(1.05)}
+footer{border-top:1px solid #222;padding:35px 6%;display:flex;justify-content:space-between;gap:20px;color:#777;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+@media(max-width:800px){
+ .navlinks{display:none}.hero{min-height:88vh}.products{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}
+}
+@media(max-width:520px){.products{grid-template-columns:1fr}section{padding:70px 5%}h1{letter-spacing:-5px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#">L<span>O</span>E</a>
+  <div class="navlinks"><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#campaign">Campaign</a></div>
+</nav>
+
+<header class="hero">
+  <img class="hero-img" src="loe-campaign.png" alt="LOE streetwear campaign">
+  <div class="hero-content">
+    <div class="kicker">LOYALTY OVER EVERYTHING</div>
+    <h1>LO<span>E</span></h1>
+    <div class="tagline">BUILT FOR THE ONES WHO MOVE DIFFERENT.</div>
+    <a class="btn" href="#shop">View Collection</a>
+  </div>
+</header>
+
+<section id="shop">
+  <div class="section-head">
+    <h2>THE COLLECTION</h2>
+    <p>FIRST DROP / 2026</p>
+  </div>
+  <div class="products">
+    <article class="product"><div class="product-img"><div class="mock-shirt"></div></div><div class="product-info"><h3>LOE Signature Hoodie</h3><p>Heavyweight streetwear</p><span class="coming">COMING SOON</span></div></article>
+    <article class="product"><div class="product-img"><div class="mock-shirt red"></div></div><div class="product-info"><h3>Loyalty Graphic Tee</h3><p>Premium cotton</p><span class="coming">COMING SOON</span></div></article>
+    <article class="product"><div class="product-img"><div class="mock-shirt"></div></div><div class="product-info"><h3>LOE Essential Sweatpants</h3><p>Relaxed fit</p><span class="coming">COMING SOON</span></div></article>
+    <article class="product"><div class="product-img"><div class="mock-shirt red"></div></div><div class="product-info"><h3>LOE Varsity Jacket</h3><p>Limited first drop</p><span class="coming">COMING SOON</span></div></article>
+    <article class="product"><div class="product-img"><div class="mock-shirt"></div></div><div class="product-info"><h3>LOE Core Tee</h3><p>Everyday essential</p><span class="coming">COMING SOON</span></div></article>
+    <article class="product"><div class="product-img"><div class="mock-shirt red"></div></div><div class="product-info"><h3>LOE Headwear</h3><p>Finishing piece</p><span class="coming">COMING SOON</span></div></article>
+  </div>
+</section>
+
+<section id="story" class="about">
+  <div><div class="kicker">THE BRAND</div><h2>LOYALTY<br>OVER<br><span>EVERYTHING.</span></h2></div>
+  <div><p>LOE is streetwear built around loyalty, confidence, and moving with purpose. This is the beginning of the brand — the first collection is coming soon.</p></div>
+</section>
+
+<section id="campaign" class="campaign">
+  <div class="section-head"><h2>CAMPAIGN</h2><p>CITY / NIGHT / LOE</p></div>
+  <img src="loe-campaign.png" alt="LOE campaign storyboard">
+</section>
+
+<footer><div>© 2026 LOE</div><div>LOYALTY OVER EVERYTHING</div><div>COMING SOON</div></footer>
+</body>
+</html>
